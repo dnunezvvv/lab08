@@ -1,3 +1,4 @@
 Primer repositorio del curso.
 Trabajo usando Git por SSH
 Este archivo se usara para practicar cambios y commits.
+Despues de git pull, el repositorio local quedo sincronizado con el remoto
